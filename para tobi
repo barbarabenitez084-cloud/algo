@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para mi cielito 💖</title>
+
+<style>
+body {
+  background: linear-gradient(to bottom, #0f0f0f, #1a1a1a);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  width: 70%;
+  margin: 20px auto;
+  box-shadow: 0 0 15px rgba(255,77,109,0.3);
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  margin: 10px;
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1f4b;
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none;
+}
+
+.heart {
+  font-size: 50px;
+  animation: latido 1s infinite;
+}
+
+@keyframes latido {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Para vos, Tobias 💖</h1>
+
+<div class="card" id="intro">
+  <p>Hay algo que quiero mostrarte… pero tenés que ir descubriéndolo paso a paso, tranqui nomas😏</p>
+  <button onclick="empezar()">Empezar 💌</button>
+</div>
+
+<div class="card hidden" id="paso1">
+  <p>¿Sabías que hay personas que llegan sin hacer ruido… pero se quedan en la mente? asi como tambien te conte</p>
+  </p>de que hay una sustancia que crea el cerebro cuando se enamora y que es igual a cuando esta en peligro</p>
+  </p>osea que vos sos como un riesgo pero, del que no quiero huir claro, PORQUE ME ENCANTAS MIERDA!!!! JAJAJAJ</p>
+  <button onclick="sig1()">Seguir</button>
+</div>
+
+<div class="card hidden" id="paso2">
+  <p>Y sin darte cuenta… empiezan a importar más de lo que pensabas.</p>
+  <button onclick="sig2()">¿Y más?</button>
+</div>
+
+<div class="card hidden" id="paso3">
+  <p>No sé cómo explicarlo… pero me gusta hablar con vos, incluso cuando no hablamos de nada importante.</p>
+  <button onclick="sig3()">Último paso</button>
+</div>
+
+<div class="card hidden" id="final">
+  <h2>💖</h2>
+  <p>No es un juego… solo quería decirte algo simple:</p>
+  <p><b>Te amo mucho, Tobias.</b></p>
+
+  <button onclick="corazon()">Tocame 💘</button>
+
+  <div id="extra" class="hidden">
+    <p>Y sí… esto es real 😳</p>
+    <div class="heart">❤️</div>
+    <p>Ahora te toca a vos reaccionar…</p>
+  </div>
+</div>
+
+<!-- 💌 MENSAJE SECRETO -->
+<div id="secreto" class="card hidden">
+  <h3>💌 Mensaje secreto</h3>
+  <p>No sé si lo vas a notar… pero desde que apareciste en mi vida, todo se siente un poquito más bonito</p>
+  <p>sé que siempre me decis que no debo ponerte en un pedestal ni nada pero sos parte de lo que me hace feliz, y ya te lo dije.</p>
+  <p>Y aunque no diga mucho cuando estoy contigo, hay cosas que se sienten más fuerte de lo que se pueden explicar.</p>
+  <div class="heart">❤️</div>
+</div>
+
+<script>
+function empezar() {
+  document.getElementById("intro").classList.add("hidden");
+  document.getElementById("paso1").classList.remove("hidden");
+}
+
+function sig1() {
+  document.getElementById("paso1").classList.add("hidden");
+  document.getElementById("paso2").classList.remove("hidden");
+}
+
+function sig2() {
+  document.getElementById("paso2").classList.add("hidden");
+  document.getElementById("paso3").classList.remove("hidden");
+}
+
+function sig3() {
+  document.getElementById("paso3").classList.add("hidden");
+  document.getElementById("final").classList.remove("hidden");
+}
+
+function corazon() {
+  document.getElementById("extra").classList.remove("hidden");
+
+  // 💌 mensaje secreto después de 4 segundos
+  setTimeout(() => {
+    document.getElementById("secreto").classList.remove("hidden");
+  }, 4000);
+}
+</script>
+
+</body>
+</html>
